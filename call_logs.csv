@@ -1,0 +1,11 @@
+crm_id,agent_id,call_status
+1001,A01,Connected
+1002,A01,Missed
+1003,A02,Connected
+1004,A02,Connected
+1005,A03,Missed
+1006,A01,Connected
+1007,A03,Connected
+1008,A02,Missed
+1009,A01,Connected
+1010,A03,Connected
